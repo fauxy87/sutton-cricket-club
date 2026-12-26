@@ -1,1 +1,1 @@
-window.SUTTON_DEPLOYMENT=Object.freeze({version:"a16cc59",label:"Automatic website build",updated:"2026-12-26T12:58:13.838705+00:00"});\n
+window.SUTTON_DEPLOYMENT=Object.freeze({version:"72e4def",label:"Automatic website build",updated:"2026-12-26T18:04:23.609601+00:00"});\n
